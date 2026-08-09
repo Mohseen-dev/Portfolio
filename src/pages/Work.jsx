@@ -6,7 +6,7 @@ import MainSection from "../components/MainSection";
 const Work = () => {
   return (
     <div className="text-black bg-black p-4 w-screen min-w-106.25 h-screen flex flex-col justify-between mobUp:flex-row">
-      <PageInsideNavBar />
+      <PageInsideNavBar pageName="Home" pageLink="" />
       <MainSection
         quickBioHeading="Work"
         quickBioPara="This is a showcase of my best work in a variety of fields including Graphic and Web Design, No-Code Development, Product Design and Product Management."

@@ -62,7 +62,7 @@ const Home = () => {
           <p className="transform rotate-270 text-center text-sm">2026</p>
         </div>
       </div> */}
-      <NavBar/>
+      <NavBar isBgWhite={true}/>
       {/* <div className="relative  bg-blue-4000  flex flex-col justify-evenly gap-4 mobUp:py-15 mobUp:px-10 mobUp:justify-start  md:flex-row md:px-0 ">
         <div className="quickBio w-[30%] min-w-95 px-3 flex flex-col justify-end bg-red-5000 md:min-w-[30%] mobUp:px-10">
           <div>

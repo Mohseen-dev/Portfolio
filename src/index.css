@@ -20,6 +20,6 @@
 }
 
 
-.mainLinkSectionLinkWrapper::-webkit-scrollbar{
+.mainLinkSectionLinkWrapper,.individualProjectDetailswrapper::-webkit-scrollbar{
 display:none
 }

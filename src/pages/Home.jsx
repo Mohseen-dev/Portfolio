@@ -110,7 +110,7 @@ const Home = () => {
           </div>
         </div>
       </div> */}
-      <MainSection quickBioHeading="Mohd Mohseen&nbsp;Khan" quickBioPara="Award-winning Product Designer working full-time at Detail Technologies – winner of Apple’s iPad App of the Year 2025." quickBioParaBottamHeading="Framer Developer and Partner." mainLinkSectionHeading_1="WORK" mainLinkSectionHeading_2="ABOUT" mainLinkSectionHeading_3="RESUME" mainLinkSectionHeading_4="CONTACT" link_1="work" link_2="about" link_3="resume" link_4="contact" isShowDomain={false} isColorChange={false}/>
+      <MainSection quickBioHeading="Mohd Mohseen&nbsp;Khan" quickBioPara="“I’m not trying to prove I’m the best. I’m trying to become better than who I was yesterday.”" quickBioParaBottamHeading="— Mohseen , Full-Stack developer " mainLinkSectionHeading_1="WORK" mainLinkSectionHeading_2="ABOUT" mainLinkSectionHeading_3="RESUME" mainLinkSectionHeading_4="CONTACT" link_1="work" link_2="about" link_3="resume" link_4="contact" isShowDomain={false} isColorChange={false}/>
     </div>
   );
 };

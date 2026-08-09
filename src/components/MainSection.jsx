@@ -25,8 +25,8 @@ const MainSection = ({
           <h1 className="quickBioHeading font-mont font-semibold my-5">
             {quickBioHeading}
           </h1>
-          <p className="quickBioPara font-mont my-5">{quickBioPara}</p>
-          <p className="quickBioParaBottamHeading font-mont my-5">
+          <p className="quickBioPara font-grand  italic my-5">{quickBioPara}</p>
+          <p className="quickBioParaBottamHeading font-mont font-semibold text-end italic my-5">
             {quickBioParaBottamHeading}
           </p>
         </div>

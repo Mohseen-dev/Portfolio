@@ -3,6 +3,7 @@ import { CiLinkedin } from "react-icons/ci";
 import { FaGithubSquare } from "react-icons/fa";
 import { PiCopyright } from "react-icons/pi";
 import { SiLeetcode } from "react-icons/si";
+import { NavLink } from "react-router-dom";
 
 const NavBar = () => {
   return (
@@ -39,23 +40,29 @@ const NavBar = () => {
 
       <div className="relative z-10 flex gap-10 items-center mobUp:flex-col">
         <div>
-          <CiLinkedin size={25} />
+          <NavLink to="https://www.linkedin.com/in/mohd-mohseen/">
+            <CiLinkedin size={25} />
+          </NavLink>
         </div>
 
         <div>
-          <FaGithubSquare size={25} />
+          <NavLink to="https://github.com/Mohseen-dev">
+            <FaGithubSquare size={25} />
+          </NavLink>
         </div>
 
         <div>
-          <SiLeetcode size={25} />
+          <NavLink to="https://leetcode.com/u/Mohd_Mohseen_Khan/">
+            <SiLeetcode size={25} />
+          </NavLink>
         </div>
 
         <div className="ml-10 w-[1.5px] h-25 transform rotate-270 bg-black group-hover:bg-white mobUp:rotate-0 mobUp:ml-0"></div>
       </div>
 
-      <div className="relative z-10 flex-col-reverse items-center gap-3 hidden mobUp:flex">
+      <div className="relative z-10 text-xs font-medium flex-col-reverse items-center gap-3 hidden mobUp:flex">
         <PiCopyright />
-        <p className="transform rotate-270 text-center text-sm">2026</p>
+        <p className="transform rotate-270 text-center text-xs font-medium">2026</p>
       </div>
     </div>
   );

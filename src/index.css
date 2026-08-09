@@ -23,3 +23,19 @@
 .mainLinkSectionLinkWrapper,.individualProjectDetailswrapper::-webkit-scrollbar{
 display:none
 }
+.aboutrightSection::-webkit-scrollbar {
+  width: 1px;
+}
+
+.aboutrightSection::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.aboutrightSection::-webkit-scrollbar-thumb {
+  background: #ffffff;
+  border-radius: 9999px;
+}
+
+.aboutrightSection::-webkit-scrollbar-thumb:hover {
+  background: #d1d1d1;
+}

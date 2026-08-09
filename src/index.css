@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "GrandSlang";
+  src: url("./assets/fonts/GrandSlang-Roman.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("./assets/fonts/Montserrat-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+@theme {
+  --font-grand: "GrandSlang", sans-serif;
+  --font-mont: "Montserrat";
+}
+
+@theme {
+  --breakpoint-mobUp: 560px;
+}
+
+
+.mainLinkSectionLinkWrapper::-webkit-scrollbar{
+display:none
+}

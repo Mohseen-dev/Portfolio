@@ -7,10 +7,9 @@ const router = createBrowserRouter([
     path: "/",
     element: <Home />,
   },
-  { path: "/work", element: <Work />},
-  {path:"/DropPin",element:<ProjectDetails/>},
-  {path:"/DropPin",element:<ProjectDetails/>}
-
+  { path: "/work", element: <Work /> },
+  // {path:"/DropPin",element:<ProjectDetails/>},
+  { path: "/work/:project", element: <ProjectDetails /> },
 ]);
 
 export default router;
